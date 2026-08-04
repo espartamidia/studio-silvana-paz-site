@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tratamento Capilar em São Bernardo do Campo | Studio Silvana Paz</title>
+<meta name="description" content="Avaliação capilar antes de colorir, fazer mechas ou tratar seu cabelo. 23 anos de experiência da Silvana Paz. Agende pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#faf6f2;
+    --bg-alt:#f3e9e0;
+    --card:#ffffff;
+    --border:#e8ddd2;
+    --text:#3a2e28;
+    --dim:#7a6a5e;
+    --accent:#b3542e;
+    --accent-dark:#8f4020;
+    --accent-soft:#e8c9b0;
+    --whatsapp:#25d366;
+    --shadow: 0 8px 24px rgba(58,46,40,.08);
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    font-family:'Inter', system-ui, sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.6;
+    font-size:16px;
+  }
+  h1,h2,h3{
+    font-family:'Playfair Display', Georgia, serif;
+    font-weight:700;
+    line-height:1.25;
+  }
+  a{ color:inherit; text-decoration:none; }
+  .container{ max-width:1100px; margin:0 auto; padding:0 24px; }
+  section{ padding:72px 0; }
+  img{ max-width:100%; display:block; }
+
+  /* CTA buttons */
+  .btn{
+    display:inline-flex; align-items:center; gap:10px;
+    background:var(--whatsapp); color:#fff;
+    font-weight:700; font-size:17px;
+    padding:16px 32px; border-radius:50px;
+    box-shadow:0 6px 18px rgba(37,211,102,.35);
+    transition:transform .15s ease, box-shadow .15s ease;
+  }
+  .btn:hover{ transform:translateY(-2px); box-shadow:0 10px 24px rgba(37,211,102,.45); }
+  .btn svg{ width:22px; height:22px; flex-shrink:0; }
+  .btn-center{ display:flex; justify-content:center; }
+
+  /* Hero */
+  .hero{
+    background:linear-gradient(180deg, var(--bg-alt) 0%, var(--bg) 100%);
+    padding:64px 0 72px;
+    text-align:center;
+  }
+  .hero-eyebrow{
+    text-transform:uppercase; letter-spacing:1.5px; font-size:12px;
+    font-weight:700; color:var(--accent); margin-bottom:18px;
+  }
+  .hero h1{
+    font-size:44px; max-width:820px; margin:0 auto 20px;
+    color:var(--accent-dark);
+  }
+  .hero p.sub{
+    font-size:18px; color:var(--dim); max-width:600px; margin:0 auto 36px;
+  }
+
+  /* Credibility bar */
+  .cred-bar{
+    background:var(--card); border-top:1px solid var(--border); border-bottom:1px solid var(--border);
+    padding:24px 0;
+  }
+  .cred-bar .container{
+    display:flex; flex-wrap:wrap; justify-content:center; gap:32px;
+    text-align:center; font-size:14px; color:var(--dim); font-weight:600;
+  }
+  .cred-bar span.divider{ opacity:.4; }
+
+  /* Section headers */
+  .section-title{ text-align:center; max-width:680px; margin:0 auto 48px; }
+  .section-title h2{ font-size:32px; color:var(--accent-dark); margin-bottom:14px; }
+  .section-title p{ color:var(--dim); font-size:16px; }
+
+  /* Problem list */
+  .pain-grid{
+    display:grid; grid-template-columns:repeat(2,1fr); gap:20px;
+    max-width:820px; margin:0 auto;
+  }
+  .pain-card{
+    background:var(--card); border:1px solid var(--border); border-radius:14px;
+    padding:24px; display:flex; gap:14px; align-items:flex-start;
+    box-shadow:var(--shadow);
+  }
+  .pain-card .icon{ font-size:22px; line-height:1; }
+  .pain-card p{ font-size:15px; color:var(--text); }
+
+  /* Pillars (solution) */
+  .pillars{
+    background:var(--bg-alt);
+  }
+  .pillar-grid{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:24px;
+  }
+  .pillar-card{
+    background:var(--card); border-radius:16px; padding:32px 28px;
+    box-shadow:var(--shadow); border-top:4px solid var(--accent);
+  }
+  .pillar-card .num{
+    font-family:'Playfair Display', serif; font-size:32px; color:var(--accent-soft);
+    font-weight:700; margin-bottom:8px;
+  }
+  .pillar-card h3{ font-size:20px; margin-bottom:10px; color:var(--accent-dark); }
+  .pillar-card p{ color:var(--dim); font-size:15px; }
+
+  /* How it works */
+  .steps{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:32px;
+    max-width:960px; margin:0 auto 48px;
+  }
+  .step{ text-align:center; }
+  .step .step-num{
+    width:52px; height:52px; border-radius:50%; background:var(--accent);
+    color:#fff; font-family:'Playfair Display', serif; font-weight:700; font-size:22px;
+    display:flex; align-items:center; justify-content:center; margin:0 auto 16px;
+  }
+  .step h3{ font-size:18px; margin-bottom:8px; color:var(--accent-dark); }
+  .step p{ color:var(--dim); font-size:14px; }
+
+  /* Placeholder blocks */
+  .placeholder-box{
+    border:2px dashed var(--accent-soft); border-radius:16px;
+    background:var(--card); padding:40px 24px; text-align:center;
+    color:var(--dim); font-size:14px; max-width:760px; margin:0 auto;
+  }
+  .placeholder-box strong{ color:var(--accent-dark); display:block; margin-bottom:8px; font-size:15px; }
+  .before-after-grid{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-bottom:24px;
+  }
+  .ba-slot{
+    aspect-ratio:3/4; border-radius:12px; border:2px dashed var(--accent-soft);
+    background:var(--bg-alt); display:flex; align-items:center; justify-content:center;
+    color:var(--dim); font-size:13px; text-align:center; padding:12px;
+  }
+  .testimonial-grid{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:16px;
+  }
+  .testimonial-slot{
+    border:2px dashed var(--accent-soft); border-radius:12px; background:var(--bg-alt);
+    padding:20px; font-size:13px; color:var(--dim); text-align:center;
+  }
+
+  /* About */
+  .about{
+    background:var(--card);
+  }
+  .about-inner{
+    max-width:760px; margin:0 auto; text-align:center;
+  }
+  .about-inner h2{ font-size:30px; color:var(--accent-dark); margin-bottom:20px; }
+  .about-inner p{ font-size:16px; color:var(--dim); }
+  .about-inner .signature{
+    margin-top:24px; font-family:'Playfair Display', serif; font-size:20px; color:var(--accent);
+  }
+
+  /* FAQ */
+  .faq-item{
+    border-bottom:1px solid var(--border); padding:20px 0; max-width:760px; margin:0 auto;
+  }
+  .faq-item h3{ font-size:17px; color:var(--accent-dark); margin-bottom:8px; font-family:'Inter'; font-weight:700; }
+  .faq-item p{ color:var(--dim); font-size:15px; }
+
+  /* Final CTA */
+  .final-cta{
+    background:linear-gradient(135deg, var(--accent-dark), var(--accent));
+    color:#fff; text-align:center; padding:72px 0;
+  }
+  .final-cta h2{ color:#fff; font-size:34px; margin-bottom:16px; }
+  .final-cta p{ color:#fbe6d8; font-size:16px; margin-bottom:32px; }
+  .final-cta .btn{ background:#fff; color:var(--accent-dark); box-shadow:0 6px 18px rgba(0,0,0,.2); }
+  .final-cta .btn svg path{ fill:#25d366; }
+
+  /* Footer */
+  footer{
+    background:var(--text); color:#e8ddd2; padding:40px 0; text-align:center; font-size:14px;
+  }
+  footer p{ margin-bottom:6px; }
+  footer a{ color:var(--accent-soft); }
+
+  /* Sticky mobile CTA */
+  .sticky-cta{
+    display:none;
+    position:fixed; bottom:0; left:0; right:0; z-index:50;
+    background:var(--card); border-top:1px solid var(--border);
+    padding:12px 16px; box-shadow:0 -4px 16px rgba(0,0,0,.08);
+  }
+  .sticky-cta .btn{ width:100%; justify-content:center; padding:14px; font-size:15px; }
+
+  @media (max-width:768px){
+    .hero h1{ font-size:30px; }
+    .hero p.sub{ font-size:16px; }
+    section{ padding:48px 0; }
+    .pain-grid, .pillar-grid, .steps, .before-after-grid, .testimonial-grid{
+      grid-template-columns:1fr;
+    }
+    .cred-bar .container{ gap:14px; font-size:12px; }
+    .cred-bar span.divider{ display:none; }
+    .final-cta h2{ font-size:26px; }
+    body{ padding-bottom:70px; }
+    .sticky-cta{ display:block; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-eyebrow">Studio Silvana Paz &middot; São Bernardo do Campo</div>
+    <h1>Mude de cor, de corte, do que quiser — sem sacrificar a saúde do seu cabelo</h1>
+    <p class="sub">Avaliação capilar personalizada antes de qualquer coloração, mecha ou correção de cor. 23 anos de experiência da Silvana Paz cuidando de cabelos em São Bernardo do Campo.</p>
+    <div class="btn-center">
+      <a class="btn" href="https://wa.me/5511987158141?text=Ol%C3%A1!%20Quero%20agendar%20minha%20avalia%C3%A7%C3%A3o%20capilar." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="#fff"><path d="M17.6 6.3A8.9 8.9 0 0 0 12 3.9a8.9 8.9 0 0 0-7.7 13.4L3 21l3.8-1.3A8.9 8.9 0 0 0 12 21a8.9 8.9 0 0 0 8.9-9c0-2.4-.9-4.6-2.5-6.3zM12 19.3a7.4 7.4 0 0 1-3.8-1l-.3-.2-2.3.8.8-2.2-.2-.3A7.4 7.4 0 1 1 19.4 12 7.4 7.4 0 0 1 12 19.3zm4-5.4c-.2-.1-1.3-.6-1.5-.7s-.3-.1-.5.1-.6.7-.7.8-.3.2-.5.1a6 6 0 0 1-1.8-1.1 6.6 6.6 0 0 1-1.2-1.5c-.1-.2 0-.4.1-.5l.3-.4c.1-.1.2-.2.2-.4a.4.4 0 0 0 0-.4c0-.1-.5-1.2-.7-1.7s-.4-.4-.5-.4h-.4a.9.9 0 0 0-.6.3 2.6 2.6 0 0 0-.8 1.9c0 1.1.8 2.2.9 2.4.1.1 1.6 2.5 4 3.5.5.2 1 .4 1.3.5a3 3 0 0 0 1.4.1c.4-.1 1.3-.5 1.5-1s.2-.9.1-1c0-.1-.2-.2-.4-.3z"/></svg>
+        Agendar Minha Avaliação Capilar
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CREDIBILITY BAR -->
+<div class="cred-bar">
+  <div class="container">
+    <span>23 anos de experiência em coloração e tratamento capilar</span>
+    <span class="divider">&bull;</span>
+    <span>Produtos profissionais Joico, Keune e SensScience</span>
+    <span class="divider">&bull;</span>
+    <span>Próximo ao Shopping Metrópole, SBC</span>
+  </div>
+</div>
+
+<!-- PROBLEM -->
+<section>
+  <div class="container">
+    <div class="section-title">
+      <h2>Se seu cabelo já passou por isso, você não está sozinha</h2>
+    </div>
+    <div class="pain-grid">
+      <div class="pain-card">
+        <div class="icon">🔥</div>
+        <p>Coloração ou mecha que deixou o fio poroso, ressecado ou quebradiço</p>
+      </div>
+      <div class="pain-card">
+        <div class="icon">💧</div>
+        <p>Cabelo que "não segura" o resultado — perde a cor ou o brilho rápido demais</p>
+      </div>
+      <div class="pain-card">
+        <div class="icon">🧬</div>
+        <p>Queda ou afinamento que ninguém nunca parou pra investigar de verdade</p>
+      </div>
+      <div class="pain-card">
+        <div class="icon">😟</div>
+        <p>Medo de fazer um procedimento novo porque o último saiu do jeito errado</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUTION / PILLARS -->
+<section class="pillars">
+  <div class="container">
+    <div class="section-title">
+      <h2>Todo procedimento começa por um diagnóstico, não por um produto</h2>
+    </div>
+    <div class="pillar-grid">
+      <div class="pillar-card">
+        <div class="num">01</div>
+        <h3>Diagnóstico Capilar</h3>
+        <p>Antes de qualquer coloração, mecha ou corte, a Silvana avalia a fibra capilar pra entender o que seu cabelo aguenta — e o que ele precisa primeiro.</p>
+      </div>
+      <div class="pillar-card">
+        <div class="num">02</div>
+        <h3>Tratamento Personalizado</h3>
+        <p>Protocolo de fortalecimento e hidratação sob medida, com produtos profissionais, antes de partir pra química.</p>
+      </div>
+      <div class="pillar-card">
+        <div class="num">03</div>
+        <h3>Coloração e Corte com Segurança</h3>
+        <p>Só depois do cabelo preparado é que entram mechas, correção de cor ou o corte — pra durar mais e não voltar quebrado.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section>
+  <div class="container">
+    <div class="section-title">
+      <h2>Do diagnóstico ao resultado, em 3 passos</h2>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h3>Agende sua avaliação</h3>
+        <p>Clique no botão e marque um horário direto pelo WhatsApp</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h3>Diagnóstico com a Silvana</h3>
+        <p>Ela examina seu cabelo e monta o plano certo pra você</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h3>Tratamento e transformação</h3>
+        <p>Cor, corte ou mecha, com a saúde do fio garantida antes</p>
+      </div>
+    </div>
+    <div class="btn-center">
+      <a class="btn" href="https://wa.me/5511987158141?text=Ol%C3%A1!%20Quero%20agendar%20minha%20avalia%C3%A7%C3%A3o%20capilar." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="#fff"><path d="M17.6 6.3A8.9 8.9 0 0 0 12 3.9a8.9 8.9 0 0 0-7.7 13.4L3 21l3.8-1.3A8.9 8.9 0 0 0 12 21a8.9 8.9 0 0 0 8.9-9c0-2.4-.9-4.6-2.5-6.3zM12 19.3a7.4 7.4 0 0 1-3.8-1l-.3-.2-2.3.8.8-2.2-.2-.3A7.4 7.4 0 1 1 19.4 12 7.4 7.4 0 0 1 12 19.3zm4-5.4c-.2-.1-1.3-.6-1.5-.7s-.3-.1-.5.1-.6.7-.7.8-.3.2-.5.1a6 6 0 0 1-1.8-1.1 6.6 6.6 0 0 1-1.2-1.5c-.1-.2 0-.4.1-.5l.3-.4c.1-.1.2-.2.2-.4a.4.4 0 0 0 0-.4c0-.1-.5-1.2-.7-1.7s-.4-.4-.5-.4h-.4a.9.9 0 0 0-.6.3 2.6 2.6 0 0 0-.8 1.9c0 1.1.8 2.2.9 2.4.1.1 1.6 2.5 4 3.5.5.2 1 .4 1.3.5a3 3 0 0 0 1.4.1c.4-.1 1.3-.5 1.5-1s.2-.9.1-1c0-.1-.2-.2-.4-.3z"/></svg>
+        Quero Agendar Minha Avaliação
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL PROOF (placeholders) -->
+<section class="pillars">
+  <div class="container">
+    <div class="section-title">
+      <h2>Resultados reais, cabelo por cabelo</h2>
+      <p>Fotos e depoimentos de clientes reais entram aqui assim que forem enviados pelo studio.</p>
+    </div>
+
+    <div class="before-after-grid">
+      <div class="ba-slot">[ Foto antes/depois 1<br>ex: "Mechas + reconstrução, 3 sessões" ]</div>
+      <div class="ba-slot">[ Foto antes/depois 2 ]</div>
+      <div class="ba-slot">[ Foto antes/depois 3 ]</div>
+    </div>
+
+    <div class="testimonial-grid">
+      <div class="testimonial-slot">[ Depoimento real 1 — nome/iniciais + foto com autorização ]</div>
+      <div class="testimonial-slot">[ Depoimento real 2 ]</div>
+      <div class="testimonial-slot">[ Depoimento real 3 ]</div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about">
+  <div class="container about-inner">
+    <h2>Quem cuida do seu cabelo</h2>
+    <p>Silvana Paz é referência em coloração e tratamento capilar em São Bernardo do Campo. Ao longo de mais de duas décadas, se especializou em recuperar cabelos danificados antes de qualquer procedimento químico — porque cor bonita só dura em cabelo saudável.</p>
+    <div class="signature">— Silvana Paz, 23 anos de experiência</div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="container">
+    <div class="section-title">
+      <h2>Perguntas frequentes</h2>
+    </div>
+    <div class="faq-item">
+      <h3>Preciso fazer tratamento mesmo se meu cabelo "está bem"?</h3>
+      <p>Sim — a avaliação existe justamente pra evitar dano antes que ele apareça, principalmente antes de mecha ou correção de cor.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Quanto tempo leva um tratamento?</h3>
+      <p>Varia conforme o diagnóstico. Isso é definido na avaliação, sem custo de surpresa.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Atende perto de mim?</h3>
+      <p>Studio na Av. Getúlio Vargas, 126, Baeta Neves, São Bernardo do Campo — a 5 minutos do Shopping Metrópole, com estacionamento fácil.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <div class="container">
+    <h2>Seu cabelo merece um plano antes de um procedimento</h2>
+    <p>Segunda a sábado, das 9h às 18h30 &middot; Av. Getúlio Vargas, 126, Baeta Neves, SBC</p>
+    <div class="btn-center">
+      <a class="btn" href="https://wa.me/5511987158141?text=Ol%C3%A1!%20Quero%20agendar%20minha%20avalia%C3%A7%C3%A3o%20capilar." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M17.6 6.3A8.9 8.9 0 0 0 12 3.9a8.9 8.9 0 0 0-7.7 13.4L3 21l3.8-1.3A8.9 8.9 0 0 0 12 21a8.9 8.9 0 0 0 8.9-9c0-2.4-.9-4.6-2.5-6.3zM12 19.3a7.4 7.4 0 0 1-3.8-1l-.3-.2-2.3.8.8-2.2-.2-.3A7.4 7.4 0 1 1 19.4 12 7.4 7.4 0 0 1 12 19.3zm4-5.4c-.2-.1-1.3-.6-1.5-.7s-.3-.1-.5.1-.6.7-.7.8-.3.2-.5.1a6 6 0 0 1-1.8-1.1 6.6 6.6 0 0 1-1.2-1.5c-.1-.2 0-.4.1-.5l.3-.4c.1-.1.2-.2.2-.4a.4.4 0 0 0 0-.4c0-.1-.5-1.2-.7-1.7s-.4-.4-.5-.4h-.4a.9.9 0 0 0-.6.3 2.6 2.6 0 0 0-.8 1.9c0 1.1.8 2.2.9 2.4.1.1 1.6 2.5 4 3.5.5.2 1 .4 1.3.5a3 3 0 0 0 1.4.1c.4-.1 1.3-.5 1.5-1s.2-.9.1-1c0-.1-.2-.2-.4-.3z"/></svg>
+        Agendar Minha Avaliação Capilar
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>Studio Silvana Paz &middot; Av. Getúlio Vargas, 126, Sala 162, Baeta Neves, São Bernardo do Campo/SP</p>
+  <p>(11) 9 8715-8141 &middot; (11) 4122-4407 &middot; <a href="https://instagram.com/studiosilvanapaz_" target="_blank" rel="noopener">@studiosilvanapaz_</a></p>
+</footer>
+
+<!-- STICKY MOBILE CTA -->
+<div class="sticky-cta">
+  <a class="btn" href="https://wa.me/5511987158141?text=Ol%C3%A1!%20Quero%20agendar%20minha%20avalia%C3%A7%C3%A3o%20capilar." target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="#fff"><path d="M17.6 6.3A8.9 8.9 0 0 0 12 3.9a8.9 8.9 0 0 0-7.7 13.4L3 21l3.8-1.3A8.9 8.9 0 0 0 12 21a8.9 8.9 0 0 0 8.9-9c0-2.4-.9-4.6-2.5-6.3zM12 19.3a7.4 7.4 0 0 1-3.8-1l-.3-.2-2.3.8.8-2.2-.2-.3A7.4 7.4 0 1 1 19.4 12 7.4 7.4 0 0 1 12 19.3zm4-5.4c-.2-.1-1.3-.6-1.5-.7s-.3-.1-.5.1-.6.7-.7.8-.3.2-.5.1a6 6 0 0 1-1.8-1.1 6.6 6.6 0 0 1-1.2-1.5c-.1-.2 0-.4.1-.5l.3-.4c.1-.1.2-.2.2-.4a.4.4 0 0 0 0-.4c0-.1-.5-1.2-.7-1.7s-.4-.4-.5-.4h-.4a.9.9 0 0 0-.6.3 2.6 2.6 0 0 0-.8 1.9c0 1.1.8 2.2.9 2.4.1.1 1.6 2.5 4 3.5.5.2 1 .4 1.3.5a3 3 0 0 0 1.4.1c.4-.1 1.3-.5 1.5-1s.2-.9.1-1c0-.1-.2-.2-.4-.3z"/></svg>
+    Agendar Avaliação
+  </a>
+</div>
+
+</body>
+</html>
